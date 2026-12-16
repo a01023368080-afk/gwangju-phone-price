@@ -1,0 +1,321 @@
+{
+  "site": {
+    "name": "광주 성지 시세",
+    "title": "광주 휴대폰 성지 오늘 시세 비교",
+    "updatedAt": "2026-12-16",
+    "unit": "만원",
+    "disclaimer": "각 매장의 공개 당근·카카오톡 채널 공지 기준 참고용이며, 재고·조건 변동이 있을 수 있으니 방문 전 해당 매장 채널에서 반드시 재확인하세요.",
+    "priceGuide": "숫자는 만원 단위이며, '-'는 기기값 0원에 현금을 오히려 받는 수준의 가격을 뜻합니다. (선약)은 선택약정 가입 기준 가격입니다."
+  },
+  "carriers": [
+    { "id": "SKT", "name": "SKT", "color": "#e11d48" },
+    { "id": "KT", "name": "KT", "color": "#f97316" },
+    { "id": "LGU", "name": "LG U+", "color": "#d946ef" }
+  ],
+  "devices": [
+    { "id": "s26", "brand": "삼성", "name": "갤럭시 S26", "short": "S26" },
+    { "id": "s26p", "brand": "삼성", "name": "갤럭시 S26+", "short": "S26+" },
+    { "id": "s26u", "brand": "삼성", "name": "갤럭시 S26 울트라", "short": "S26U" },
+    { "id": "flip8", "brand": "삼성", "name": "갤럭시 Z 플립8", "short": "플립8" },
+    { "id": "fold8w", "brand": "삼성", "name": "갤럭시 Z 폴드8W", "short": "폴드8W" },
+    { "id": "fold8u", "brand": "삼성", "name": "갤럭시 Z 폴드8U", "short": "폴드8U" },
+    { "id": "ip17", "brand": "애플", "name": "아이폰 17", "short": "아17" },
+    { "id": "ip17n", "brand": "애플", "name": "아이폰 17N", "short": "아17N" },
+    { "id": "ip17p", "brand": "애플", "name": "아이폰 17 Pro", "short": "아17P" },
+    { "id": "ip18p", "brand": "애플", "name": "아이폰 18 Pro", "short": "아18P" },
+    { "id": "ip18pm", "brand": "애플", "name": "아이폰 18 Pro Max", "short": "아18PM" }
+  ],
+  "stores": [
+    {
+      "id": "dundun",
+      "name": "든든통신",
+      "area": "광산구 월곡동",
+      "baseDate": "2026-12-16",
+      "source": "카카오채널 공지",
+      "url": "https://pf.kakao.com/_RWkAX",
+      "urlLabel": "카카오채널에서 확인",
+      "commonCondition": null,
+      "conditions": {
+        "SKT": "10.9만 요금제 6개월 / 마스콜3 2개월, 파손보험 2개월, 우주패스 4개월 0원",
+        "KT": "번호이동 120·기기변경 110 6개월 / 부가 4개월: 보험, 필수팩 9,900원, 티빙 9,500원 / 카드 자동이체 2개월, 미발급 +4만",
+        "LGU": "115 6개월 / 부가 3개월: 브이컬 15,400원, 교보+구글원 16,500원, 폰교체패스"
+      },
+      "prices": {
+        "SKT": {
+          "s26": { "transfer": -16, "change": -2 },
+          "s26p": { "status": "소진" },
+          "s26u": { "transfer": 39, "change": 54 },
+          "flip8": { "transfer": 22, "change": 39 },
+          "fold8w": { "transfer": 93, "change": 82 },
+          "fold8u": { "transfer": 111, "change": 126 },
+          "ip17": { "transfer": 39, "change": 34 },
+          "ip18p": { "transfer": 77, "change": 98 },
+          "ip18pm": { "transfer": 165, "change": 171 }
+        },
+        "KT": {
+          "s26": { "transfer": -36, "change": -6 },
+          "s26p": { "transfer": 3, "change": 34 },
+          "s26u": { "transfer": 27, "change": 58 },
+          "flip8": { "transfer": 25, "change": 42 },
+          "fold8w": { "transfer": 71, "change": 95 },
+          "fold8u": { "transfer": 114, "change": 131 },
+          "ip17": { "transfer": 15, "change": 38 },
+          "ip17p": { "transfer": 41, "change": 59 },
+          "ip18p": { "transfer": 59, "change": 85 },
+          "ip18pm": { "transfer": 107, "change": 133 }
+        },
+        "LGU": {
+          "s26": { "transfer": -38, "change": -20 },
+          "s26p": { "transfer": -14, "change": 15 },
+          "s26u": { "transfer": 17, "change": 48 },
+          "flip8": { "transfer": 20, "change": 24 },
+          "fold8w": { "transfer": 82, "change": 74 },
+          "fold8u": { "transfer": 109, "change": 113 },
+          "ip17": { "transfer": 22, "change": 55 },
+          "ip18p": { "transfer": 58, "change": 88 },
+          "ip18pm": { "transfer": 104, "change": 134 }
+        }
+      }
+    },
+    {
+      "id": "bongi",
+      "name": "봉이모바일 상무점",
+      "area": "서구 치평동",
+      "baseDate": "2026-12-16",
+      "source": "카카오채널 공지",
+      "url": "https://pf.kakao.com/_TpSju",
+      "urlLabel": "카카오채널에서 확인",
+      "commonCondition": "반납·장기할부·제휴카드 없음 표기",
+      "conditions": {
+        "SKT": null,
+        "KT": null,
+        "LGU": null
+      },
+      "prices": {
+        "SKT": {
+          "s26": { "transfer": -15, "change": -5 },
+          "s26p": { "transfer": 29, "change": 29 },
+          "s26u": { "transfer": 39, "change": 49 },
+          "flip8": { "transfer": 34, "change": 49 },
+          "fold8w": { "transfer": 99, "change": 89 },
+          "fold8u": { "transfer": 124, "change": 139 },
+          "ip17n": { "transfer": 54, "change": 49 },
+          "ip18p": { "transfer": 79, "change": 99 },
+          "ip18pm": { "transfer": 144, "change": 159 }
+        },
+        "KT": {
+          "s26": { "transfer": -15, "change": 0 },
+          "s26p": { "transfer": 4, "change": 19 },
+          "s26u": { "transfer": 39, "change": 59 },
+          "flip8": { "transfer": 49, "change": 54 },
+          "fold8w": { "transfer": 94, "change": 109 },
+          "fold8u": { "transfer": 139, "change": 144 },
+          "ip17p": { "transfer": 59, "change": 69 },
+          "ip18p": { "transfer": 89, "change": 104 },
+          "ip18pm": { "transfer": 134, "change": 149 }
+        },
+        "LGU": {
+          "s26": { "transfer": -20, "change": -10 },
+          "s26p": { "transfer": 0, "change": 29 },
+          "s26u": { "transfer": 19, "change": 49 },
+          "flip8": { "transfer": 29, "change": 29 },
+          "fold8w": { "transfer": 89, "change": 84 },
+          "fold8u": { "transfer": 119, "change": 124 },
+          "ip17n": { "transfer": 4, "change": 59 },
+          "ip18p": { "transfer": 69, "change": 99 },
+          "ip18pm": { "transfer": 119, "change": 149 }
+        }
+      }
+    },
+    {
+      "id": "utel",
+      "name": "유텔레콤 양산동 노란집",
+      "area": "북구 양산동",
+      "baseDate": "2026-12-16",
+      "source": "카카오채널 공지",
+      "url": "https://pf.kakao.com/_ixazFn",
+      "urlLabel": "카카오채널에서 확인",
+      "commonCondition": null,
+      "conditions": {
+        "SKT": "10.9만 (마스콜·보험 2개월, 우주패스·벅스 없음)",
+        "KT": "번호이동 120·기기변경 110 (부가 125일, 신한가족만족카드 1회 납부, 미발급 +3만)",
+        "LGU": "115 (부가 93일, 워치9 무료 2년 약정, 미가입 +2만)"
+      },
+      "prices": {
+        "SKT": {
+          "s26": { "transfer": -13, "change": 0 },
+          "s26u": { "transfer": 41, "change": 56 },
+          "flip8": { "transfer": 24, "change": 39 },
+          "fold8w": { "transfer": 95, "change": 84 },
+          "fold8u": { "transfer": 113, "change": 128 },
+          "ip17": { "transfer": 47, "change": 42 },
+          "ip18p": { "transfer": 79, "change": 99 },
+          "ip18pm": { "transfer": 155, "change": 144, "flags": { "change": "선약" } }
+        },
+        "KT": {
+          "s26": { "transfer": -26, "change": 2 },
+          "s26p": { "transfer": 2, "change": 33 },
+          "s26u": { "transfer": 37, "change": 67 },
+          "flip8": { "transfer": 35, "change": 50 },
+          "fold8w": { "transfer": 81, "change": 103 },
+          "fold8u": { "transfer": 124, "change": 139 },
+          "ip17p": { "transfer": 42, "change": 59 },
+          "ip18p": { "transfer": 69, "change": 94 },
+          "ip18pm": { "transfer": 132, "change": 157, "flags": { "change": "선약" } }
+        },
+        "LGU": {
+          "s26": { "transfer": -33, "change": -19 },
+          "s26p": { "transfer": -17, "change": 14 },
+          "s26u": { "transfer": 17, "change": 48 },
+          "flip8": { "transfer": 20, "change": 22 },
+          "fold8w": { "transfer": 82, "change": 74 },
+          "fold8u": { "transfer": 109, "change": 112 },
+          "ip17": { "transfer": 28, "change": 60 },
+          "ip18p": { "transfer": 62, "change": 92 },
+          "ip18pm": { "transfer": 125, "change": 155, "flags": { "change": "선약" } }
+        }
+      }
+    },
+    {
+      "id": "pargoza",
+      "name": "휴대폰파괴자 본점",
+      "area": "광산구 소촌동",
+      "baseDate": "2026-12-16",
+      "source": "당근 소식",
+      "url": "https://pf.kakao.com/_uxcPrn",
+      "urlLabel": "카카오채널에서 확인",
+      "commonCondition": "카드·반납·워치 조건 없음 표기",
+      "conditions": {
+        "SKT": null,
+        "KT": null,
+        "LGU": null
+      },
+      "prices": {
+        "SKT": {
+          "s26": { "transfer": -16, "change": -2 },
+          "s26p": { "transfer": 3, "change": 19 },
+          "s26u": { "transfer": 38, "change": 53 },
+          "flip8": { "transfer": 21, "change": 37 },
+          "fold8w": { "transfer": 92, "change": 81 },
+          "fold8u": { "transfer": 110, "change": 125 },
+          "ip18p": { "transfer": 76, "change": 97 },
+          "ip18pm": { "transfer": 152, "change": 141, "flags": { "change": "선약" } }
+        },
+        "KT": {
+          "s26": { "transfer": -30, "change": 0 },
+          "s26p": { "transfer": 9, "change": 38 },
+          "s26u": { "transfer": 32, "change": 63 },
+          "flip8": { "transfer": 30, "change": 47 },
+          "fold8w": { "transfer": 76, "change": 100 },
+          "fold8u": { "transfer": 119, "change": 136 },
+          "ip18p": { "transfer": 65, "change": 91 },
+          "ip18pm": { "transfer": 112, "change": 138 }
+        },
+        "LGU": {
+          "s26": { "transfer": -38, "change": -21 },
+          "s26p": { "transfer": -18, "change": 13 },
+          "s26u": { "transfer": 16, "change": 47 },
+          "flip8": { "transfer": 19, "change": 22 },
+          "fold8w": { "transfer": 81, "change": 73 },
+          "fold8u": { "transfer": 108, "change": 111 },
+          "ip18p": { "transfer": 59, "change": 89 },
+          "ip18pm": { "transfer": 104, "change": 134 }
+        }
+      }
+    },
+    {
+      "id": "jesang",
+      "name": "휴대폰제일싼집",
+      "area": "광산구 송정동",
+      "baseDate": "2026-12-16",
+      "source": "카카오채널 공지",
+      "url": "https://pf.kakao.com/_kxnwxgn",
+      "urlLabel": "카카오채널에서 확인",
+      "commonCondition": "카드·워치·반납 없음",
+      "conditions": {
+        "SKT": "109 (마스콜·보험·우주패스·벅스 17,500원 2개월)",
+        "KT": "120·110 (필수팩L 9,900원, OTT스벅 9,900원, 보험 4개월)",
+        "LGU": "115 (브이컬 15,400원, 교보+구글 16,500원, 보험 3개월)"
+      },
+      "prices": {
+        "SKT": {
+          "s26": { "transfer": -16, "change": -2 },
+          "s26p": { "transfer": -3, "change": 19 },
+          "s26u": { "transfer": 38, "change": 53 },
+          "flip8": { "transfer": 21, "change": 37 },
+          "fold8w": { "transfer": 92, "change": 81 },
+          "fold8u": { "transfer": 110, "change": 125 },
+          "ip18p": { "transfer": 76, "change": 97 },
+          "ip18pm": { "transfer": 152, "change": 141, "flags": { "change": "선약" } }
+        },
+        "KT": {
+          "s26": { "transfer": -30, "change": 0 },
+          "s26p": { "transfer": 9, "change": 38 },
+          "s26u": { "transfer": 32, "change": 63 },
+          "flip8": { "transfer": 30, "change": 47 },
+          "fold8w": { "transfer": 76, "change": 100 },
+          "fold8u": { "transfer": 119, "change": 136 },
+          "ip18p": { "transfer": 65, "change": 91 },
+          "ip18pm": { "transfer": 112, "change": 138 }
+        },
+        "LGU": {
+          "s26": { "transfer": -38, "change": -21 },
+          "s26p": { "transfer": -18, "change": 13 },
+          "s26u": { "transfer": 16, "change": 47 },
+          "flip8": { "transfer": 19, "change": 22 },
+          "fold8w": { "transfer": 81, "change": 73 },
+          "fold8u": { "transfer": 108, "change": 111 },
+          "ip18p": { "transfer": 59, "change": 89 },
+          "ip18pm": { "transfer": 104, "change": 134 }
+        }
+      }
+    },
+    {
+      "id": "matjip",
+      "name": "광주휴대폰맛집",
+      "area": "광산구 신가동",
+      "baseDate": "2026-12-14",
+      "source": "당근 소식",
+      "url": "https://www.daangn.com/kr/local-profile/%ED%9C%B4%EB%8C%80%ED%8F%B0%EB%A7%9B%EC%A7%91-xo9bvwfhx5iz/",
+      "urlLabel": "당근 소식에서 확인",
+      "commonCondition": "제휴카드 필수·중고폰 반납·워치 조건 없음 표기",
+      "conditions": {
+        "SKT": null,
+        "KT": null,
+        "LGU": null
+      },
+      "prices": {
+        "SKT": {
+          "s26": { "transfer": -20, "change": -7 },
+          "s26u": { "transfer": 34, "change": 49 },
+          "flip8": { "transfer": 19, "change": 34 },
+          "fold8w": { "transfer": 89, "change": 78 },
+          "fold8u": { "transfer": 109, "change": 122 },
+          "ip18p": { "transfer": 74, "change": 95 },
+          "ip18pm": { "transfer": 154, "change": 142, "flags": { "change": "선약" } }
+        },
+        "KT": {
+          "s26": { "transfer": -36, "change": -6 },
+          "s26p": { "transfer": -9, "change": 27 },
+          "s26u": { "transfer": 24, "change": 59 },
+          "flip8": { "transfer": 25, "change": 44 },
+          "fold8w": { "transfer": 74, "change": 96 },
+          "fold8u": { "transfer": 119, "change": 131 },
+          "ip17p": { "transfer": 38, "change": 54 },
+          "ip18p": { "transfer": 55, "change": 89 },
+          "ip18pm": { "transfer": 120, "change": 154, "flags": { "change": "선약" } }
+        },
+        "LGU": {
+          "s26": { "transfer": -35, "change": -14 },
+          "s26u": { "transfer": 24, "change": 49 },
+          "flip8": { "transfer": 24, "change": 24 },
+          "fold8w": { "transfer": 84, "change": 76 },
+          "fold8u": { "transfer": 110, "change": 120 },
+          "ip17n": { "transfer": 9, "change": 60 },
+          "ip18p": { "transfer": 65, "change": 94 },
+          "ip18pm": { "transfer": 129, "change": 157, "flags": { "change": "선약" } }
+        }
+      }
+    }
+  ]
+}

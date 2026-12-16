@@ -1,0 +1,131 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>광주 휴대폰 성지 오늘 시세 비교 | 광주 성지 시세</title>
+  <meta name="description" content="광주 휴대폰 성지 6개 매장의 공개 채널 공지 시세를 통신사·번호이동/기기변경·기종별로 한눈에 비교합니다. 매일 갱신되는 광주 성지 시세표.">
+  <meta property="og:title" content="광주 휴대폰 성지 오늘 시세 비교">
+  <meta property="og:description" content="광주 6개 매장 공개 시세를 통신사·기종별로 한눈에 비교하고 최저가 매장을 확인하세요.">
+  <meta property="og:type" content="website">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Crect width='100' height='100' rx='22' fill='%230f172a'/%3E%3Crect x='30' y='18' width='40' height='64' rx='7' fill='none' stroke='%23fff' stroke-width='6'/%3E%3Ccircle cx='50' cy='70' r='4' fill='%23fff'/%3E%3C/svg%3E">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="#top" aria-label="광주 성지 시세 홈">
+        <span class="brand-mark" aria-hidden="true">
+          <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="6" y="2" width="12" height="20" rx="2.5"/><line x1="10" y1="18" x2="14" y2="18"/></svg>
+        </span>
+        <span class="brand-text">
+          <strong>광주 성지 시세</strong>
+          <small>휴대폰 공개 시세 비교</small>
+        </span>
+      </a>
+      <div class="date-chip" id="date-chip" aria-live="polite">기준일 확인 중…</div>
+    </div>
+  </header>
+
+  <div class="disclaimer-top" role="note">
+    <div class="container">
+      <span class="disclaimer-icon" aria-hidden="true">ⓘ</span>
+      <p id="disclaimer-top-text">각 매장의 공개 당근·카카오톡 채널 공지 기준 참고용이며, 재고·조건 변동이 있을 수 있으니 방문 전 해당 매장 채널에서 반드시 재확인하세요.</p>
+    </div>
+  </div>
+
+  <main id="top">
+    <section class="hero">
+      <div class="container">
+        <p class="hero-eyebrow">광주 지역 휴대폰 공개 시세 모음</p>
+        <h1>광주 휴대폰 성지<br>오늘 시세 한눈에 비교</h1>
+        <p class="hero-sub">광주 6개 매장이 공개 채널에 올린 오늘 시세를 한곳에 모았습니다. 통신사·가입유형·기종을 고르면 매장별 가격과 최저가를 바로 볼 수 있어요.</p>
+        <ul class="hero-stats" id="hero-stats" aria-label="요약 정보"></ul>
+      </div>
+    </section>
+
+    <div class="tabbar-wrap">
+      <div class="container">
+        <div class="tabbar" role="tablist" aria-label="화면 전환">
+          <button class="tab-btn is-active" id="tab-prices" role="tab" aria-selected="true" aria-controls="view-prices" data-view="prices" type="button">
+            <span aria-hidden="true">📱</span> 기종별 시세
+          </button>
+          <button class="tab-btn" id="tab-stores" role="tab" aria-selected="false" aria-controls="view-stores" data-view="stores" type="button">
+            <span aria-hidden="true">🏪</span> 매장 조건·채널
+          </button>
+        </div>
+      </div>
+    </div>
+
+    <section class="view" id="view-prices" role="tabpanel" aria-labelledby="tab-prices">
+      <div class="container">
+        <div class="filters card" aria-label="시세 필터">
+          <div class="filter-row">
+            <span class="filter-label">통신사</span>
+            <div class="seg seg-carrier" id="carrier-tabs" role="tablist" aria-label="통신사 선택"></div>
+          </div>
+          <div class="filter-row">
+            <span class="filter-label">가입유형</span>
+            <div class="seg seg-join" id="join-toggle" role="group" aria-label="가입유형 선택">
+              <button class="seg-btn is-active" type="button" data-join="transfer" aria-pressed="true">번호이동</button>
+              <button class="seg-btn" type="button" data-join="change" aria-pressed="false">기기변경</button>
+            </div>
+          </div>
+          <div class="filter-row search-row">
+            <label class="sr-only" for="device-search">기종 검색</label>
+            <div class="search-box">
+              <svg class="search-icon" viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="11" cy="11" r="7"/><line x1="21" y1="21" x2="16.65" y2="16.65"/></svg>
+              <input type="search" id="device-search" placeholder="기종 검색 (예: S26, 아이폰 18)" autocomplete="off" enterkeyhint="search">
+              <button type="button" class="search-clear" id="search-clear" aria-label="검색어 지우기" hidden>✕</button>
+            </div>
+          </div>
+          <div class="filter-status" id="filter-status"></div>
+        </div>
+
+        <div class="legend" aria-label="표기 안내">
+          <span class="legend-item"><span class="badge badge-best">최저가</span> 오늘(12/16) 공개 시세 기준 가장 낮은 가격</span>
+          <span class="legend-item"><span class="badge badge-date">12/14 기준</span> 이전 날짜 공지 데이터</span>
+          <span class="legend-item"><span class="badge badge-flag">선약</span> 선택약정 가입 기준</span>
+        </div>
+
+        <div id="device-list" class="device-grid" aria-live="polite"></div>
+        <div id="device-empty" class="empty-state" hidden>
+          <p class="empty-emoji" aria-hidden="true">🔍</p>
+          <p class="empty-title">검색 결과가 없어요</p>
+          <p class="empty-sub">다른 기종명으로 검색하거나 검색어를 지워 보세요.</p>
+          <button type="button" class="btn-outline" id="empty-reset">전체 기종 보기</button>
+        </div>
+
+        <p class="guide-note" id="price-guide"></p>
+      </div>
+    </section>
+
+    <section class="view" id="view-stores" role="tabpanel" aria-labelledby="tab-stores" hidden>
+      <div class="container">
+        <div class="section-head">
+          <h2>매장별 부가서비스·카드·워치 조건</h2>
+          <p>같은 가격이라도 요금제·부가서비스·제휴카드·워치 조건에 따라 실제 부담이 달라집니다. 매장 공지 원문을 요약했으니 계약 전 꼭 확인하세요.</p>
+        </div>
+        <div class="disclaimer-inline" role="note">
+          <span aria-hidden="true">ⓘ</span>
+          <p class="disclaimer-text">각 매장의 공개 당근·카카오톡 채널 공지 기준 참고용이며, 재고·조건 변동이 있을 수 있으니 방문 전 해당 매장 채널에서 반드시 재확인하세요.</p>
+        </div>
+        <div id="store-list" class="store-grid"></div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-disclaimer" role="note">
+        <strong>안내</strong>
+        <p class="disclaimer-text">각 매장의 공개 당근·카카오톡 채널 공지 기준 참고용이며, 재고·조건 변동이 있을 수 있으니 방문 전 해당 매장 채널에서 반드시 재확인하세요.</p>
+      </div>
+      <p class="footer-meta" id="footer-meta"></p>
+      <p class="footer-note">본 사이트는 특정 매장의 홍보 페이지가 아닌, 공개된 지역 시세를 정리한 참고용 정보 페이지입니다. 가격·재고·조건의 최종 확인은 각 매장 공식 채널에서 해주세요.</p>
+    </div>
+  </footer>
+
+  <script src="app.js"></script>
+</body>
+</html>
