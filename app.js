@@ -126,9 +126,20 @@
     return { store: store, value: value, status: status, flag: flag };
   }
 
+  function devicesForCarrier() {
+    return DATA.devices.filter(function (dev) {
+      for (var i = 0; i < DATA.stores.length; i++) {
+        var carrierPrices = DATA.stores[i].prices && DATA.stores[i].prices[state.carrier];
+        if (carrierPrices && carrierPrices[dev.id]) return true;
+      }
+      return false;
+    });
+  }
+
   function renderPrices() {
     var q = normalize(state.query);
-    var visible = DATA.devices.filter(function (dev) {
+    var base = devicesForCarrier();
+    var visible = base.filter(function (dev) {
       if (!q) return true;
       return normalize(dev.name + ' ' + dev.short + ' ' + dev.brand).indexOf(q) !== -1;
     });
@@ -136,9 +147,9 @@
     var carrier = carrierInfo(state.carrier);
     var statusText = carrier.name + ' · ' + JOIN_LABEL[state.join] + ' 기준 · ';
     if (q) {
-      statusText += '전체 ' + DATA.devices.length + '개 기종 중 ' + visible.length + '개 검색됨';
+      statusText += carrier.name + ' 공개 ' + base.length + '개 기종 중 ' + visible.length + '개 검색됨';
     } else {
-      statusText += visible.length + '개 기종';
+      statusText += '공개 ' + visible.length + '개 기종';
     }
     $('filter-status').textContent = statusText;
 
