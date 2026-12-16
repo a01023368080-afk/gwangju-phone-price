@@ -274,10 +274,10 @@
       "id": "matjip",
       "name": "광주휴대폰맛집",
       "area": "광산구 신가동",
-      "baseDate": "2026-12-14",
-      "source": "당근 소식",
-      "url": "https://www.daangn.com/kr/local-profile/%ED%9C%B4%EB%8C%80%ED%8F%B0%EB%A7%9B%EC%A7%91-xo9bvwfhx5iz/",
-      "urlLabel": "당근 소식에서 확인",
+      "baseDate": "2026-12-16",
+      "source": "카카오채널 고정글 (12/16)",
+      "url": "https://pf.kakao.com/_eijlb/93426054",
+      "urlLabel": "카카오채널에서 확인",
       "commonCondition": "제휴카드 필수·중고폰 반납·워치 조건 없음 표기",
       "conditions": {
         "SKT": null,
@@ -286,34 +286,35 @@
       },
       "prices": {
         "SKT": {
-          "s26": { "transfer": -20, "change": -7 },
-          "s26u": { "transfer": 34, "change": 49 },
-          "flip8": { "transfer": 19, "change": 34 },
-          "fold8w": { "transfer": 89, "change": 78 },
-          "fold8u": { "transfer": 109, "change": 122 },
-          "ip18p": { "transfer": 74, "change": 95 },
-          "ip18pm": { "transfer": 154, "change": 142, "flags": { "change": "선약" } }
+          "s26": { "transfer": -15, "change": 4 },
+          "s26u": { "transfer": 44, "change": 59 },
+          "flip8": { "transfer": 29, "change": 44 },
+          "fold8w": { "transfer": 99, "change": 89 },
+          "fold8u": { "transfer": 119, "change": 129 },
+          "ip17n": { "transfer": 49, "change": 44 },
+          "ip18p": { "transfer": 84, "change": 104 },
+          "ip18pm": { "transfer": 159, "change": 149, "flags": { "change": "선약" } }
         },
         "KT": {
-          "s26": { "transfer": -36, "change": -6 },
-          "s26p": { "transfer": -9, "change": 27 },
-          "s26u": { "transfer": 24, "change": 59 },
-          "flip8": { "transfer": 25, "change": 44 },
-          "fold8w": { "transfer": 74, "change": 96 },
-          "fold8u": { "transfer": 119, "change": 131 },
-          "ip17p": { "transfer": 38, "change": 54 },
-          "ip18p": { "transfer": 55, "change": 89 },
-          "ip18pm": { "transfer": 120, "change": 154, "flags": { "change": "선약" } }
+          "s26": { "transfer": -25, "change": 0 },
+          "s26p": { "transfer": 4, "change": 34 },
+          "s26u": { "transfer": 39, "change": 66 },
+          "flip8": { "transfer": 34, "change": 49 },
+          "fold8w": { "transfer": 80, "change": 104 },
+          "fold8u": { "transfer": 124, "change": 144 },
+          "ip17p": { "transfer": 42, "change": 59 },
+          "ip18p": { "transfer": 69, "change": 95 },
+          "ip18pm": { "transfer": 135, "change": 160, "flags": { "change": "선약" } }
         },
         "LGU": {
-          "s26": { "transfer": -35, "change": -14 },
-          "s26u": { "transfer": 24, "change": 49 },
-          "flip8": { "transfer": 24, "change": 24 },
-          "fold8w": { "transfer": 84, "change": 76 },
-          "fold8u": { "transfer": 110, "change": 120 },
+          "s26": { "transfer": -30, "change": -14 },
+          "s26u": { "transfer": 24, "change": 54 },
+          "flip8": { "transfer": 24, "change": 29 },
+          "fold8w": { "transfer": 89, "change": 82 },
+          "fold8u": { "transfer": 114, "change": 119 },
           "ip17n": { "transfer": 9, "change": 60 },
-          "ip18p": { "transfer": 65, "change": 94 },
-          "ip18pm": { "transfer": 129, "change": 157, "flags": { "change": "선약" } }
+          "ip18p": { "transfer": 64, "change": 94 },
+          "ip18pm": { "transfer": 124, "change": 157, "flags": { "change": "선약" } }
         }
       }
     }
